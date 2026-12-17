@@ -7,9 +7,8 @@
 ### More about me
 
 - 📍 Ribeirão Pires, SP.
-- 💻 UX Manager at TAAK
-- 📚 Student at Faculdade de Tecnologia Termomecanica.
-
+- 💻 UX Manager at TAAK.
+- 📚 Computer engineer.
 
 ### Find me 🔎
 [![Linkedin Badge](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lauragbento/)
